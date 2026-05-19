@@ -1,28 +1,18 @@
 # Laurent Jakubowski
-> Chef de projet — Transformation numérique & innovation publique
+> Chef de projet — Transformation numérique
 
 ---
 
 ## Profil
 
-25 années d’expérience dans les projets informatiques publics et la transformation numérique des organisations.
+25 années d’expérience dans des projets informatiques de différentes tailles et la transformation numérique des organisations.
 
-Je conçois et pilote des solutions numériques pragmatiques, centrées sur les usages et la qualité du service rendu. Mon approche combine :
+Je conçois et pilote des solutions numériques pragmatiques, centrées sur les usages et la qualité du service rendu. 
+Mon approche combine :
 - culture produit,
 - accompagnement métier,
-- innovation publique,
 - qualité web,
 - sobriété numérique.
-
----
-
-## Chiffres clés
-
-- 25 ans d’expérience
-- 3 grandes collectivités territoriales
-- Transformation numérique
-- IA générative
-- GreenIT & qualité web
 
 ---
 
@@ -63,7 +53,7 @@ Je conçois et pilote des solutions numériques pragmatiques, centrées sur les 
 - Accompagnement des métiers de la communication
 - Mise en œuvre de solutions SaaS
 - Design system
-- Expérimentation IA générative
+- Expérimentation et vulgarisation IA générative
 
 ---
 
@@ -74,7 +64,7 @@ Je conçois et pilote des solutions numériques pragmatiques, centrées sur les 
 - Co-animation du tiers lieu Innolab62
 - Innovation publique et transformation numérique
 - Veille et sourcing
-- Produit de prise de rendez-vous en maison solidarité
+- Produit de prise de rendez-vous en maison solidarité (Lapins)
 
 #### Chef de projet informatique
 
@@ -89,7 +79,6 @@ Je conçois et pilote des solutions numériques pragmatiques, centrées sur les 
 #### Décisionnel / SharePoint / Gestion de projets
 
 - Entrepôts de données
-- Migration OWB / BO
 - Mise en œuvre de TMA
 - Coordination d’équipes prestataires
 - Premier applicatif web métier en 2002
@@ -110,16 +99,14 @@ Je conçois et pilote des solutions numériques pragmatiques, centrées sur les 
 
 - Anglais — C1
 - Allemand — niveau scolaire
-- Polonais — apprentissage en cours
+- Polonais — A2 (apprentissage en cours)
 
 ---
 
 ## Centres d’intérêt
 
 - Guitare & piano
-- Planche à voile
-- Innovation publique
-- Radiohead.fr (co-webmaster)
+- Radiohead
 
 ---
 
